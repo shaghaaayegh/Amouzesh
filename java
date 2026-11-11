@@ -256,3 +256,22 @@ console.log(multiply(5,10))*/
 console.log(calculateDiscount(100000,10))
 console.log(calculateDiscount(100000,20))
 */
+
+
+/*function calculatePrice(price,taxPercent=10){
+    let taxAmount=price*(taxPercent/100)
+    let result=price+taxAmount
+    return result
+}
+console.log(calculatePrice(1000000,20))
+console.log(calculatePrice(1000000))*/
+
+
+
+/*function calculateTransfer(amount,feePercent=1){
+    let feeAmount=amount*(feePercent/100)
+    let result=amount-feeAmount
+    return result
+}
+console.log(calculateTransfer(100000,2))
+console.log(calculateTransfer(100000))*/
