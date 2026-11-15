@@ -1,0 +1,194 @@
+//global variable
+/*let applicationName="super app"
+function showApplicationName(){
+    console.log(applicationName)
+}
+showApplicationName()
+console.log(applicationName)*/
+
+//function scope
+/*function calculatePayment(){
+    let paymentAmount=500000
+    console.log(paymentAmount)
+}
+calculatePayment()
+console.log(paymentAmount)*/
+
+//block scope
+
+/*let userName="Ali"
+function showUser(){
+    let age=30
+    console.log(userName)
+    console.log(age)
+
+}
+showUser()
+console.log(userName)
+console.log(age)*/
+
+/*let taxPercent=10
+function calculateTransaction(amount,feePercent){
+    let feeAmount=amount*feePercent/100
+    let taxAmount=amount*taxPercent/100
+    let totalAmount=amount+feeAmount+taxAmount
+    return totalAmount
+}
+
+console.log(calculateTransaction(1000000,2))*/
+
+
+//array
+/*let userNames=["sara","ali","reza","mina"]
+//console.log(userNames.length)
+//userNames.push("shaghayegh") //darj be enteha
+//console.log(userNames)
+//console.log(userNames.pop())  //hazf az enteha
+console.log(userNames.includes("reza")) //search
+console.log(userNames.indexOf("rezaa")) //search
+
+console.log(userNames.slice(1,3))*/
+
+/*let users=[
+    {id:1,name:"ali",icActive:true},
+    {id:2,name:"sara",isActive:false},
+    {id:3,name:"reza",isActive:true}
+]
+console.log(users[1].name)
+console.log(users[2].isActive*/
+
+/*let transaction=[150000,300000,450000,600000,750000]
+console.log(transaction[0])//avalin 
+console.log(transaction[transaction.length-1])//chape akharin
+console.log(transaction.length)//tedad
+console.log(transaction.slice(1,4))//chape 1 ta 3*/
+
+
+
+/*let users=[
+    {id:1,name:"sara",icActive:true},
+    {id:2,name:"ali",isActive:false},
+    {id:3,name:"reza",isActive:true},
+    {id:3,name:"mina",isActive:false}
+]
+console.log(users[2].name)
+console.log(users[1].isActive)
+console.log(users.length)*/
+
+
+/*
+//ravesh1
+let transaction=[150000,300000,450000,600000,750000]
+for(let amount of transaction){
+    console.log(amount)
+}
+//ravesh2
+for(let i=0;i<transaction.length;i++){
+    console.log(transaction[i])
+}*/
+
+
+/*
+//raveshe1
+// let users=[
+    {id:1,name:"sara",isActive:true},
+    {id:2,name:"ali",isActive:false},
+    {id:3,name:"reza",isActive:true},
+    {id:3,name:"mina",isActive:false}
+]
+for(let user of users){
+    if (user.isActive){
+        console.log(user.name)
+    }
+}
+
+//raveshe2
+let users=[
+    {id:1,name:"sara",isActive:true},
+    {id:2,name:"ali",isActive:false},
+    {id:3,name:"reza",isActive:true},
+    {id:3,name:"mina",isActive:false}
+]
+for(let user of users){
+    if (!user.isActive){
+        continue
+    }  
+    console.log(user.name)
+}*/
+
+
+/*let users=[101,102,103,104,105]
+for(let i of users){
+    if(i===103){
+        console.log("user found")
+        break;
+    }
+    console.log(i)
+}
+*/
+
+
+/*
+//chape 1 ta 10
+for(let i=1;i<=10;i++){
+    console.log(i)
+}
+//adade zoj beyne 1 ta 20
+for (let i=2;i<=20;i+=2){
+    console.log(i)
+}
+//chape 10 ta 1
+for(let i=10;i>=1;i--){
+    console.log(i)
+}*/
+
+
+
+//name karabaran/name karbarane faal/tedade karbarane faal
+/*let users=[
+    {id:1,name:"sara",isActive:true},
+    {id:2,name:"ali",isActive:false},
+    {id:3,name:"reza",isActive:true},
+    {id:4,name:"mina",isActive:false},
+    {id:5,name:"nima",isActive:false}
+]
+
+let activecount=0
+for (let i of users){
+    console.log(i.name)
+
+    if(i.isActive){
+        console.log("active user:" +i.name)
+        activecount++
+    }
+}
+console.log("active users count:"+activecount)*/
+
+
+/*
+//tarakoneshaye balaye 500000,jame mablagh,peyda kardane 103 , khorooj
+let transactions=[
+    {id:101,amount:150000},
+    {id:102,amount:300000},
+    {id:103,amount:750000},
+    {id:104,amount:200000},
+    {id:105,amount:900000}
+]
+let sum=0
+for (let i of transactions){  
+    if (i.amount>500000)
+    {
+        console.log("amount more than 500000:"+i.amount)
+    }
+    sum+=i.amount
+}
+ console.log("total sum:"+sum)
+
+ for(let transaction of transactions){
+    if(transaction.id===103){
+        console.log("transaction failed:",transaction)
+        break
+    }
+ }*/
+
+    
