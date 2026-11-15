@@ -1,3 +1,3 @@
 # Amouzesh
-amouzesh git
-test2
+amouzesh git & java script
+
